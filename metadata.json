@@ -1,0 +1,5 @@
+{
+  "name": "Bingo Familiar",
+  "description": "Um aplicativo de bingo em tempo real para jogar com família e amigos. Inclui gerador de cartões, sistema de sorteio e histórico de partidas salvo em banco de dados.",
+  "requestFramePermissions": []
+}
